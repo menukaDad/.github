@@ -6,5 +6,10 @@
   },
   "dependencies": {
     "sponsorkit": "^17.1.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "sharp@0.34.5": "https://npm.aikido.io/2d452095d71bfda873af2/sharp@0.34.5-aikido.3"
+    }
   }
 }
